@@ -1,0 +1,7 @@
+.vs/
+out/
+cmake-build-debug/
+.idea/
+.DS_Store
+.vscode/
+build/
